@@ -1,4 +1,9 @@
 
+/* =========================================
+   ONLINE TEST EXAM PORTAL
+   Complete Responsive CSS
+========================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,8 +16,10 @@ body {
     color: #263445;
 }
 
+/* HEADER */
+
 header {
-    background: linear-gradient(135deg,#123c70,#087eaa);
+    background: linear-gradient(135deg, #123c70, #087eaa);
     color: white;
     text-align: center;
     padding: 40px 15px;
@@ -30,13 +37,18 @@ header h1 {
 
 header p {
     opacity: .9;
+    line-height: 1.6;
 }
+
+/* MAIN CONTAINER */
 
 .container {
     max-width: 1150px;
     width: 94%;
     margin: 30px auto;
 }
+
+/* WELCOME */
 
 .welcome {
     margin-bottom: 22px;
@@ -49,6 +61,7 @@ header p {
 
 .welcome p {
     color: #718096;
+    line-height: 1.6;
 }
 
 /* FOLDER PANEL */
@@ -79,6 +92,12 @@ button {
     background: #e8f1fa;
     color: #1266a5;
     margin-left: 8px;
+    transition: .3s;
+}
+
+.secondary-btn:hover {
+    background: #1266a5;
+    color: white;
 }
 
 button:disabled {
@@ -90,6 +109,7 @@ button:disabled {
     margin-top: 15px;
     color: #718096;
     font-size: 13px;
+    line-height: 1.6;
 }
 
 /* STATS */
@@ -109,6 +129,7 @@ button:disabled {
     align-items: center;
     gap: 15px;
     min-width: 180px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.04);
 }
 
 .stat-box span {
@@ -122,6 +143,7 @@ button:disabled {
 .stat-box p {
     font-size: 13px;
     color: #777;
+    margin-top: 4px;
 }
 
 /* SEARCH */
@@ -137,100 +159,166 @@ button:disabled {
     border-radius: 10px;
     font-size: 15px;
     outline: none;
+    background: white;
+    transition: .3s;
 }
 
-/* GRID */
+.search-section input:focus {
+    border-color: #1266a5;
+    box-shadow: 0 0 0 3px rgba(18,102,165,.10);
+}
+
+/* SECTION HEADING */
 
 .section-heading {
     display: flex;
     justify-content: space-between;
-    margin-bottom: 18px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
 }
 
 .section-heading h2 {
     color: #173c65;
+    font-size: 21px;
 }
 
 .section-heading span {
     color: #777;
+    font-size: 14px;
+    white-space: nowrap;
 }
+
+/* =========================================
+   BEAUTIFUL TEST CARD DESIGN
+========================================= */
 
 .exam-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill,minmax(230px,1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+    gap: 22px;
 }
 
+/* CARD */
+
 .exam-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
     background: white;
-    padding: 22px;
-    border-radius: 15px;
-    border: 1px solid #e7edf5;
-    box-shadow: 0 4px 15px rgba(0,0,0,.05);
-    transition: .3s;
+    padding: 23px;
+    border-radius: 17px;
+    border: 1px solid #e3eaf3;
+    box-shadow: 0 5px 18px rgba(20, 50, 90, .07);
+    transition: all .3s ease;
     min-width: 0;
+    min-height: 225px;
+    overflow: hidden;
+}
+
+/* TOP COLOR LINE */
+
+.exam-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #1266a5, #08a6c5);
 }
 
 .exam-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0,0,0,.1);
+    transform: translateY(-7px);
+    box-shadow: 0 13px 30px rgba(18, 60, 100, .13);
+    border-color: #c8def2;
 }
 
-.exam-icon {
-    width: 55px;
-    height: 55px;
-    display: grid;
-    place-items: center;
-    background: #e7f2ff;
-    border-radius: 13px;
-    font-size: 28px;
-    margin-bottom: 15px;
+/* TEST NUMBER */
+
+.exam-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    padding: 7px 13px;
+    margin-bottom: 17px;
+    border-radius: 30px;
+    background: #e8f3ff;
+    color: #1266a5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .7px;
 }
+
+/* CARD TITLE */
 
 .exam-card h3 {
     color: #173c65;
-    font-size: 18px;
+    font-size: 19px;
+    line-height: 1.5;
     margin-bottom: 10px;
     overflow-wrap: anywhere;
 }
 
-.exam-card p {
-    color: #777;
-    font-size: 13px;
-    margin-bottom: 15px;
+/* FILE NAME */
+
+.exam-card .file-name {
+    color: #8290a0;
+    font-size: 12px;
+    margin-bottom: 20px;
     overflow-wrap: anywhere;
 }
 
-.exam-file {
-    color: #999;
-    font-size: 12px;
-    margin-bottom: 12px;
-}
+/* START TEST BUTTON */
 
-.exam-btn {
-    display: block;
-    background: #1266a5;
-    color: white;
-    text-decoration: none;
+.exam-card .start-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 45px;
+    margin-top: auto;
+    padding: 12px 15px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #1266a5, #087eaa);
+    color: #ffffff !important;
+    text-decoration: none !important;
     text-align: center;
-    padding: 12px;
-    border-radius: 8px;
+    font-size: 14px;
     font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: all .25s ease;
 }
 
-.exam-btn:hover {
-    background: #084b80;
+.exam-card .start-btn:hover {
+    background: linear-gradient(135deg, #084b80, #075b83);
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(18,102,165,.20);
 }
 
-/* EMPTY */
+.exam-card .start-btn:active {
+    transform: scale(.98);
+}
+
+.exam-card .start-btn:focus-visible {
+    outline: 3px solid #8ec9f5;
+    outline-offset: 3px;
+}
+
+/* EMPTY MESSAGE */
 
 .empty {
+    display: none;
     background: white;
     padding: 40px 15px;
     text-align: center;
     border-radius: 14px;
     color: #777;
-    margin-top: 15px;
+    margin-top: 20px;
+    border: 1px dashed #d4deea;
 }
 
 .empty div {
@@ -243,6 +331,12 @@ button:disabled {
     margin-bottom: 8px;
 }
 
+.empty p {
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
 footer {
     background: #173c65;
     color: white;
@@ -251,40 +345,166 @@ footer {
     margin-top: 45px;
 }
 
+footer h3 {
+    margin-bottom: 8px;
+}
+
 footer p {
     font-size: 13px;
     margin-top: 8px;
 }
 
-@media(max-width:600px) {
-    header h1 {
-        font-size: 22px;
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 32px 15px;
     }
 
-    .secondary-btn {
-        margin: 10px 0 0;
+    header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        width: 92%;
     }
 
     .exam-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .exam-card {
+        padding: 18px;
+        min-height: 215px;
+    }
+
+    .exam-card h3 {
+        font-size: 16px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    .container {
+        width: 93%;
+        margin: 22px auto;
+    }
+
+    .welcome h2 {
+        font-size: 20px;
+    }
+
+    .folder-panel {
+        padding: 17px;
+    }
+
+    .secondary-btn {
+        margin: 0;
+        width: 100%;
+    }
+
+    .stats {
+        gap: 10px;
+    }
+
+    .stat-box {
+        flex: 1;
+        min-width: 135px;
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .stat-box span {
+        font-size: 24px;
+    }
+
+    .stat-box h3 {
+        font-size: 17px;
+    }
+
+    .stat-box p {
+        font-size: 11px;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+    .section-heading span {
+        font-size: 12px;
+    }
+
+    .exam-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
 
     .exam-card {
         padding: 14px;
+        min-height: 205px;
+        border-radius: 13px;
+    }
+
+    .exam-number {
+        font-size: 10px;
+        padding: 6px 9px;
+        margin-bottom: 12px;
     }
 
     .exam-card h3 {
         font-size: 15px;
+        line-height: 1.4;
     }
 
-    .exam-card p {
-        font-size: 12px;
+    .exam-card .file-name {
+        font-size: 11px;
+        margin-bottom: 15px;
     }
+
+    .exam-card .start-btn {
+        font-size: 12px;
+        min-height: 42px;
+        padding: 10px 5px;
+    }
+
 }
 
-@media(max-width:360px) {
+/* VERY SMALL MOBILE */
+
+@media (max-width: 360px) {
+
     .exam-grid {
         grid-template-columns: 1fr;
     }
+
+    .exam-card {
+        min-height: 190px;
+        padding: 19px;
+    }
+
+    .exam-card h3 {
+        font-size: 17px;
+    }
+
+    .exam-card .start-btn {
+        font-size: 14px;
+    }
+
 }
