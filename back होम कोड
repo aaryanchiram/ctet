@@ -1,0 +1,41 @@
+<a href="index.html" class="go-home-btn">
+    🏠 Go To Home
+</a>
+
+
+
+/* GO TO HOME BUTTON */
+
+.go-home-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 22px;
+    background: #2ea512;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 12px rgba(18, 102, 165, 0.20);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.go-home-btn:hover {
+    background: #f62d2d;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(18, 102, 165, 0.30);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .go-home-btn {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+}
