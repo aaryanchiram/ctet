@@ -281,7 +281,7 @@ button:disabled {
     margin-top: auto;
     padding: 12px 15px;
     border-radius: 9px;
-    background: linear-gradient(135deg, #1266a5, #087eaa);
+    background: #1266a5;
     color: #ffffff !important;
     text-decoration: none !important;
     text-align: center;
@@ -293,10 +293,10 @@ button:disabled {
 }
 
 .exam-card .start-btn:hover {
-    background: linear-gradient(135deg, #084b80, #075b83);
+    background: #084b80;
     color: #ffffff !important;
     transform: translateY(-2px);
-    box-shadow: 0 5px 12px rgba(18,102,165,.20);
+    box-shadow: 0 5px 12px rgba(18, 102, 165, .25);
 }
 
 .exam-card .start-btn:active {
