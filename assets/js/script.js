@@ -115,17 +115,13 @@ function createTestCard(test, index) {
 
 
     // Start Button
-    const button = document.createElement("a");
+   const button = document.createElement("a");
 
-    button.className = "start-btn";
-
-    button.textContent = "टेस्ट शुरू करें →";
-
-    button.href = "./" + encodeURIComponent(test.file);
-
-    button.target = "_blank";
-
-    button.rel = "noopener";
+button.className = "start-btn";
+button.textContent = "टेस्ट शुरू करें →";
+button.href = "./" + encodeURIComponent(test.file);
+button.target = "_blank";
+button.rel = "noopener noreferrer";
 
 
     // Add Elements
