@@ -87,51 +87,59 @@ function showEmptyMessage(title, message) {
 ===================================================== */
 
 function createTestCard(test, index) {
-
     const card = document.createElement("div");
-
     card.className = "exam-card";
 
-    // Test Number
-    const number = document.createElement("div");
+    // TOP IMAGE SECTION
+    const banner = document.createElement("div");
+    banner.className = "exam-banner";
 
+    const bannerOverlay = document.createElement("div");
+    bannerOverlay.className = "exam-banner-overlay";
+
+    const bannerLabel = document.createElement("span");
+    bannerLabel.textContent = "ONLINE EXAMINATION";
+
+    bannerOverlay.appendChild(bannerLabel);
+    banner.appendChild(bannerOverlay);
+
+    // TEST INFORMATION
+    const content = document.createElement("div");
+    content.className = "exam-content";
+
+    const number = document.createElement("span");
     number.className = "exam-number";
-
     number.textContent = "TEST " + (index + 1);
 
-
-    // Test Title
     const title = document.createElement("h3");
-
     title.textContent = test.title;
 
-
-    // File Name
     const fileName = document.createElement("p");
-
     fileName.className = "file-name";
+    fileName.textContent = "📄 " + test.file;
 
-    fileName.textContent = test.file;
+    content.appendChild(number);
+    content.appendChild(title);
+    content.appendChild(fileName);
 
+    // BUTTON SECTION
+    const footer = document.createElement("div");
+    footer.className = "exam-card-footer";
 
-    // Start Button
-   const button = document.createElement("a");
+    const button = document.createElement("a");
+    button.className = "start-btn";
+    button.textContent = "टेस्ट शुरू करें →";
+    button.href = "./" + encodeURIComponent(test.file);
+    button.target = "_blank";
+    button.rel = "noopener noreferrer";
 
-button.className = "start-btn";
-button.textContent = "टेस्ट शुरू करें →";
-button.href = "./" + encodeURIComponent(test.file);
-button.target = "_blank";
-button.rel = "noopener noreferrer";
+    footer.appendChild(button);
 
-
-    // Add Elements
-    card.appendChild(number);
-    card.appendChild(title);
-    card.appendChild(fileName);
-    card.appendChild(button);
+    card.appendChild(banner);
+    card.appendChild(content);
+    card.appendChild(footer);
 
     return card;
-
 }
 
 
