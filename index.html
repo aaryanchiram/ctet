@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Automatic Online Test Portal</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">📚</div>
+    <h1>ONLINE TEST EXAM PORTAL</h1>
+    <p>अपनी परीक्षा चुनें और ऑनलाइन टेस्ट शुरू करें</p>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <h2>सभी ऑनलाइन टेस्ट परीक्षाएँ</h2>
+        <p>अपने टेस्ट फोल्डर को चुनें और सभी परीक्षाएँ देखें।</p>
+    </section>
+
+    <section class="folder-panel">
+        <button id="selectFolder" class="primary-btn">
+            📂 TEST FOLDER चुनें
+        </button>
+
+        <button id="scanFolder" class="secondary-btn" disabled>
+    🔄 Refresh / Scan
+</button>
+
+        <p id="folderStatus">अभी कोई फोल्डर नहीं चुना गया है।</p>
+    </section>
+
+    <section class="stats">
+        <div class="stat-box">
+            <span>📝</span>
+            <div>
+                <h3 id="totalTests">0</h3>
+                <p>कुल टेस्ट</p>
+            </div>
+        </div>
+
+        <div class="stat-box">
+            <span>🟢</span>
+            <div>
+                <h3 id="portalStatus">Ready</h3>
+                <p>पोर्टल स्थिति</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="🔍 परीक्षा का नाम खोजें..."
+        >
+    </section>
+
+    <section>
+        <div class="section-heading">
+            <h2>📚 उपलब्ध परीक्षाएँ</h2>
+            <span id="resultCount">0 टेस्ट</span>
+        </div>
+
+        <div class="exam-grid" id="examGrid"></div>
+
+        <div class="empty" id="emptyMessage">
+    <div>📂</div>
+    <h3>टेस्ट फोल्डर चुनना आवश्यक है!</h3>
+    <p>पोर्टल शुरू करने के लिए ऊपर दिए गए TEST FOLDER चुनें बटन पर क्लिक करें।</p>
+</div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>ONLINE TEST EXAM PORTAL</h3>
+    <p>आपकी सफलता, हमारा उद्देश्य।</p>
+    <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
