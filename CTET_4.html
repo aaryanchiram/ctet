@@ -1,4 +1,44 @@
-<!doctype html><html lang="hi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CTET Paper II</title><style>body{font:16px system-ui;background:#f3f5fb;margin:0;color:#172033}.wrap{max-width:900px;margin:30px auto;padding:16px}.card{background:white;border-radius:18px;padding:24px;box-shadow:0 8px 30px #0001}.opt,button{padding:12px;border:1px solid #ddd;border-radius:10px;background:white;cursor:pointer;margin:5px}.primary{background:#5546d7;color:white}progress{width:100%;height:10px}</style><div class="wrap"><div class="card"><h1>CTET Paper-II Interactive Mock Test</h1><p>CDP 30 • हिंदी 30 • संस्कृत 30 • सामाजिक विज्ञान 60</p><progress id="p" max="150" value="0"></progress><h3 id="n"></h3><p id="q"></p><div id="o"></div><p id="f"></p><button id="lock" class="primary">उत्तर लॉक करें</button><button id="next">अगला प्रश्न →</button><button id="reset">रीसेट</button><div id="stats"></div></div></div><script>
+<!doctype html><html lang="hi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CTET Paper II</title>
+ <a href="index.html" class="go-home-btn">
+    🏠 Go To Home
+</a>
+  <style>
+    /* GO TO HOME BUTTON */
+
+.go-home-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 22px;
+    background: #2ea512;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 12px rgba(18, 102, 165, 0.20);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.go-home-btn:hover {
+    background: #f62d2d;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(18, 102, 165, 0.30);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .go-home-btn {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+}
+    body{font:16px system-ui;background:#f3f5fb;margin:0;color:#172033}.wrap{max-width:900px;margin:30px auto;padding:16px}.card{background:white;border-radius:18px;padding:24px;box-shadow:0 8px 30px #0001}.opt,button{padding:12px;border:1px solid #ddd;border-radius:10px;background:white;cursor:pointer;margin:5px}.primary{background:#5546d7;color:white}progress{width:100%;height:10px}</style><div class="wrap"><div class="card"><h1>CTET Paper-II Interactive Mock Test</h1><p>CDP 30 • हिंदी 30 • संस्कृत 30 • सामाजिक विज्ञान 60</p><progress id="p" max="150" value="0"></progress><h3 id="n"></h3><p id="q"></p><div id="o"></div><p id="f"></p><button id="lock" class="primary">उत्तर लॉक करें</button><button id="next">अगला प्रश्न →</button><button id="reset">रीसेट</button><div id="stats"></div></div></div><script>
 const topics=[
 ["CDP",30,["वाइगोत्स्की का निकटस्थ विकास क्षेत्र किसे बताता है?","निर्माणात्मक मूल्यांकन का उद्देश्य क्या है?","समावेशी शिक्षा का मूल सिद्धांत क्या है?","आंतरिक प्रेरणा का उदाहरण कौन-सा है?","पियाजे की ठोस संक्रियात्मक अवस्था में कौन-सी क्षमता उभरती है?"]],
 ["हिंदी",30,["स्किमिंग का उद्देश्य क्या है?","कोड-स्विचिंग का अर्थ क्या है?","संप्रेषणात्मक भाषा-शिक्षण किस पर बल देता है?","‘नीला आकाश’ में ‘नीला’ कौन-सा पद है?","LSRW का सही क्रम कौन-सा है?"]],
