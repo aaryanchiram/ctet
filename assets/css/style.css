@@ -1,0 +1,290 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5fa;
+    color: #263445;
+}
+
+header {
+    background: linear-gradient(135deg,#123c70,#087eaa);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    opacity: .9;
+}
+
+.container {
+    max-width: 1150px;
+    width: 94%;
+    margin: 30px auto;
+}
+
+.welcome {
+    margin-bottom: 22px;
+}
+
+.welcome h2 {
+    color: #173c65;
+    margin-bottom: 7px;
+}
+
+.welcome p {
+    color: #718096;
+}
+
+/* FOLDER PANEL */
+
+.folder-panel {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.05);
+}
+
+button {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.primary-btn {
+    background: #1266a5;
+    color: white;
+}
+
+.secondary-btn {
+    background: #e8f1fa;
+    color: #1266a5;
+    margin-left: 8px;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+#folderStatus {
+    margin-top: 15px;
+    color: #718096;
+    font-size: 13px;
+}
+
+/* STATS */
+
+.stats {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    background: white;
+    padding: 18px 22px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 180px;
+}
+
+.stat-box span {
+    font-size: 30px;
+}
+
+.stat-box h3 {
+    color: #1266a5;
+}
+
+.stat-box p {
+    font-size: 13px;
+    color: #777;
+}
+
+/* SEARCH */
+
+.search-section {
+    margin-bottom: 25px;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* GRID */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    color: #173c65;
+}
+
+.section-heading span {
+    color: #777;
+}
+
+.exam-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(230px,1fr));
+    gap: 20px;
+}
+
+.exam-card {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    border: 1px solid #e7edf5;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+    transition: .3s;
+    min-width: 0;
+}
+
+.exam-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+
+.exam-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: #e7f2ff;
+    border-radius: 13px;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.exam-card h3 {
+    color: #173c65;
+    font-size: 18px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.exam-card p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.exam-file {
+    color: #999;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.exam-btn {
+    display: block;
+    background: #1266a5;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.exam-btn:hover {
+    background: #084b80;
+}
+
+/* EMPTY */
+
+.empty {
+    background: white;
+    padding: 40px 15px;
+    text-align: center;
+    border-radius: 14px;
+    color: #777;
+    margin-top: 15px;
+}
+
+.empty div {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.empty h3 {
+    color: #173c65;
+    margin-bottom: 8px;
+}
+
+footer {
+    background: #173c65;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 45px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    .secondary-btn {
+        margin: 10px 0 0;
+    }
+
+    .exam-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 12px;
+    }
+
+    .exam-card {
+        padding: 14px;
+    }
+
+    .exam-card h3 {
+        font-size: 15px;
+    }
+
+    .exam-card p {
+        font-size: 12px;
+    }
+}
+
+@media(max-width:360px) {
+    .exam-grid {
+        grid-template-columns: 1fr;
+    }
+}
