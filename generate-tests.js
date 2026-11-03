@@ -41,16 +41,29 @@ for (const item of files) {
         title = fileName.replace(/\.html$/i, "");
     }
 
+    const ctetMatch = fileName.match(/^CTET_(\\d+)\\.html$/i);
+
+    // CTET फाइल का कार्ड नाम हमेशा फाइल नंबर के अनुसार रखें
+    if (ctetMatch) {
+        title = "CTET_" + ctetMatch[1];
+    }
+
     tests.push({
         title,
-        file: fileName
+        file: fileName,
+        testNumber: ctetMatch ? Number(ctetMatch[1]) : null
     });
 
 }
 
-tests.sort((a, b) =>
-    a.title.localeCompare(b.title, "hi")
-);
+tests.sort((a, b) => {
+    if (a.testNumber !== null && b.testNumber !== null) {
+        return a.testNumber - b.testNumber;
+    }
+    if (a.testNumber !== null) return -1;
+    if (b.testNumber !== null) return 1;
+    return a.title.localeCompare(b.title, "hi");
+});
 
 const outputPath = path.join(root, "tests.json");
 
