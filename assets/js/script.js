@@ -109,7 +109,10 @@ function createTestCard(test, index) {
 
     const number = document.createElement("span");
     number.className = "exam-number";
-    number.textContent = "TEST " + (index + 1);
+    const testNumberMatch = test.file.match(/^CTET_(\\d+)\\.html$/i);
+    number.textContent = testNumberMatch
+        ? "TEST" + testNumberMatch[1]
+        : "TEST " + (index + 1);
 
     const title = document.createElement("h3");
     title.textContent = test.title;
