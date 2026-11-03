@@ -41,7 +41,7 @@ for (const item of files) {
         title = fileName.replace(/\.html$/i, "");
     }
 
-    const ctetMatch = fileName.match(/^CTET_(\\d+)\\.html$/i);
+    const ctetMatch = fileName.match(/^CTET_(\d+)\.html$/i);
 
     // CTET फाइल का कार्ड नाम हमेशा फाइल नंबर के अनुसार रखें
     if (ctetMatch) {
