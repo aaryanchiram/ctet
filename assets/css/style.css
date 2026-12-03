@@ -600,3 +600,19 @@ footer p {
         font-size: 14px;
     }
 }
+/* Visitor Counter Design */
+
+#visitorCount {
+    font-size: 26px;
+    font-weight: 800;
+    color: #16834a;
+    font-variant-numeric: tabular-nums;
+}
+
+.stats .stat-box {
+    transition: 0.3s ease;
+}
+
+.stats .stat-box:hover {
+    transform: translateY(-4px);
+}
