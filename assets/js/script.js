@@ -449,3 +449,42 @@ if (document.readyState === "loading") {
     initializePortal();
 
 }
+
+// =================================
+// WEBSITE VISITOR COUNTER
+// HTML + CSS + JAVASCRIPT
+// =================================
+
+(function () {
+
+    const today = new Date().toLocaleDateString('en-CA');
+
+    let totalVisitors = Number(
+        localStorage.getItem('ctet_total_visitors') || 0
+    );
+
+    const lastVisit = localStorage.getItem('ctet_last_visit');
+
+    // एक ब्राउजर को एक दिन में एक बार गिनें
+    if (lastVisit !== today) {
+
+        totalVisitors++;
+
+        localStorage.setItem(
+            'ctet_total_visitors',
+            totalVisitors
+        );
+
+        localStorage.setItem(
+            'ctet_last_visit',
+            today
+        );
+    }
+
+    const counter = document.getElementById('visitorCount');
+
+    if (counter) {
+        counter.textContent = totalVisitors.toLocaleString('en-IN');
+    }
+
+})();
